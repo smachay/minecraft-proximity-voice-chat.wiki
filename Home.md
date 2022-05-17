@@ -24,5 +24,5 @@ Now, that you have all the required information you can begin editing the config
 Similarly to the template data provided for you in the config file, in the links section of your *config.yml* file, put the player's UUID following Discord ID.
 Please make sure that this data is formatted correctly (exactly as template data, including digits length and all dashes).
 
-## Player links configuration using Discord SRV
+### Player links configuration using Discord SRV
 To configure player links with Discord SRV please refer to Discord SRV [tutorial](https://docs.discordsrv.com/Installation/) explaining every step in the configuration process. After that, there is not much needed to be configured on this plugin's side.
