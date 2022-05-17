@@ -19,6 +19,7 @@ There are two ways of configuring our plugin: using our own Discord link system 
 To add a new player link to the config you will need 2 pieces of information about this player:
 * Player's Minecraft Universal Unique ID (UUID). You can convert the player's nickname to UUID [here](https://mcuuid.net/) (as long as you are using an online-mode server).
 * Player's Discord ID, which you can get following [this](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID) tutorial.
+
 Now, that you have all the required information you can begin editing the config file.
 Similarly to the template data provided for you in the config file, in the links section of your *config.yml* file, put the player's UUID following Discord ID.
 Please make sure that this data is formatted correctly (exactly as template data, including digits length and all dashes).
