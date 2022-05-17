@@ -1,0 +1,27 @@
+# How to configure proximity voice chat and use it on your own Minecraft server
+In order to properly use our plugin, you need to perform some initial configuration steps. This wiki will guide you through everything you need to do.
+
+# Configuring the plugin
+As with any other Bukkit plugin, first, you need to download the *.jar* file and place it into your *plugins* folder. After running the server for the first time with the plugin loaded, config file should be generated. It will look something like this:
+```yml
+maxHearDistance: 100                           # Max hearing distance in blocks
+noAttenuationDistance: 10                      # Max distance up to there is no voice attenuation
+webSocketPort: 8080                            # Socket server port (we will talk about it later)
+links:                                         # Discord ID - Minecraft UID link list (that also will be explained later in this tutorial)
+  00000000-0000-0000-0000-000000000000: 0
+```
+## Adding discord links
+There are two ways of configuring our plugin: using our own Discord link system or Discord SRV. Our implementation is a lot simpler and faster in configuration, however, Discord SRV solution is a lot more flexible and user-friendly. Also please keep in mind that if you choose our implementation you will need to manually add every player to the config file whereas in Discord SRV every player can link their accounts on their own.
+
+### Player links configuration using the plugins link system
+**Be aware that if you decide to use this option, you will need to add every player manually to the config file. This means that if a new player joins your server, YOU will need to add his credentials manually to the config file in order for this player to use proximity voice chat.**
+
+To add a new player link to the config you will need 2 pieces of information about this player:
+* Player's Minecraft Universal Unique ID (UUID). You can convert the player's nickname to UUID [here](https://mcuuid.net/) (as long as you are using an online-mode server).
+* Player's Discord ID, which you can get following [this](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID) tutorial.
+Now, that you have all the required information you can begin editing the config file.
+Similarly to the template data provided for you in the config file, in the links section of your *config.yml* file, put the player's UUID following Discord ID.
+Please make sure that this data is formatted correctly (exactly as template data, including digits length and all dashes).
+
+## Player links configuration using Discord SRV
+To configure player links with Discord SRV please refer to Discord SRV [tutorial](https://docs.discordsrv.com/Installation/) explaining every step in the configuration process. After that, there is not much needed to be configured on this plugin's side.
