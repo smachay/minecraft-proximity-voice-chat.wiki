@@ -1,6 +1,23 @@
 In order to properly use our plugin, you need to perform some initial configuration steps. This wiki will guide you through everything you need to do.
+# What is DiscordVC?
+DiscordVC is a plugin allowing players to use proximity voice chat without installing any modifications for Minecraft. It's the simplest possible solution for small groups of players wanting to enhance their Minecraft gameplay. 
+## So how does it work?
+DiscordVC heavily relies on *[BetterDiscord](https://betterdiscord.app/)* plugin manager to provide cross-user voice attenuation. This means that for DiscordVC to work, every player who wants to take advantage of this plugin has to have installed the BetterDiscord plugin manager and load our Discord plugin into it. 
 
-# Configuring Minecraft plugin
+### In detail
+DiscordVC Minecraft plugin gathers all player's positions and creates *a distance matrix* consisting of relative distances between any pair of players on the server. Gathered data is then converted to volume data between players. Now, for end-users to take advantage of this data, Bukkit plugin provides a WebSocket server endpoint, that's why it's required to forward an additional port for DiscordVC to work. Now, when a discord user joins Minecraft voice chat channel (configured by the server admin), our Discord plugin opens a new socket connection to the Bukkit server socket providing the user's Discord ID. Next, Minecraft plugin look-ups the discord link user table and looks for entry containing provided Discord ID. Depending on the result of this operation socket connection is closed and rejected, or Minecraft server starts sending volume lists relative to the given user.
+
+# Prerequisites
+To use our plugin you first need to:
+* Have Bukkit-based server engine on your Minecraft server
+* Have minimal experience in editing *.yml* files
+* Be able to forward additional ports besides default Minecraft ports
+
+Any player on the server willing to use DiscordVC:
+* Must install [BetterDiscord](https://betterdiscord.app/) plugin manager
+* Load our custom Discord plugin to *BetterDiscord*
+
+# Configuring the Minecraft plugin
 As with any other Bukkit plugin, first, you need to download the *.jar* file and place it into your *plugins* folder. After running the server for the first time with the plugin loaded, config file should be generated. It will look something like this:
 ```yml
 maxHearDistance: 100           # Max hearing distance in blocks
@@ -27,3 +44,7 @@ Please make sure that this data is formatted correctly (exactly as template data
 To configure player links with Discord SRV please refer to Discord SRV [tutorial](https://docs.discordsrv.com/Installation/) explaining every step in the configuration process. After that, there is not much needed to be done on our plugin's side. MinecraftVC will automatically detect DiscordSRV and connect to its API to acquire existing player links. This method is a lot faster if you've been already using DiscordSRV prior to installing this plugin. 
 
 # Configuring BetterDiscord plugin
+Now, that you have configured all major functions in our Bukkit plugin, its time to take care of Discord side.
+## What is BetterDiscord?
+BetterDiscord is a plugin manager for Discord. Just like in Minecraft, in order to install plugins, you have to install Bukkit, in Discord you can do the same with help of BetterDiscord.
+## 
