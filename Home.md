@@ -26,6 +26,7 @@ webSocketPort: 8080            # Socket server port (we will talk about it later
 links:                         # Discord ID - Minecraft UID link list (that also will be explained later in this tutorial)
   00000000-0000-0000-0000-000000000000: 0
 ```
+## Configuring WebSocket port
 ## Adding discord links
 There are two ways of configuring our plugin: using our own Discord link system or Discord SRV. Our implementation is a lot simpler and faster in configuration, however, Discord SRV solution is a lot more flexible and user-friendly. Also please keep in mind that if you choose our implementation you will need to manually add every player to the config file whereas in Discord SRV every player can link their accounts on their own.
 
