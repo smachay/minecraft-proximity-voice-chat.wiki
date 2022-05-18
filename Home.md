@@ -4,10 +4,10 @@ In order to properly use our plugin, you need to perform some initial configurat
 # Configuring Minecraft plugin
 As with any other Bukkit plugin, first, you need to download the *.jar* file and place it into your *plugins* folder. After running the server for the first time with the plugin loaded, config file should be generated. It will look something like this:
 ```yml
-maxHearDistance: 100                           # Max hearing distance in blocks
-noAttenuationDistance: 10                      # Max distance up to there is no voice attenuation
-webSocketPort: 8080                            # Socket server port (we will talk about it later)
-links:                                         # Discord ID - Minecraft UID link list (that also will be explained later in this tutorial)
+maxHearDistance: 100                   # Max hearing distance in blocks
+noAttenuationDistance: 10              # Max distance up to there is no voice attenuation
+webSocketPort: 8080                    # Socket server port (we will talk about it later)
+links:                                 # Discord ID - Minecraft UID link list (that also will be explained later in this tutorial)
   00000000-0000-0000-0000-000000000000: 0
 ```
 ## Adding discord links
