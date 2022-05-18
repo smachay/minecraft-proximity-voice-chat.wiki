@@ -24,6 +24,6 @@ Similarly to the template data provided for you in the config file, in the links
 Please make sure that this data is formatted correctly (exactly as template data, including digits length and all dashes).
 
 ### Player links configuration using Discord SRV
-To configure player links with Discord SRV please refer to Discord SRV [tutorial](https://docs.discordsrv.com/Installation/) explaining every step in the configuration process. After that, there is not much needed to be configured on this plugin's side.
+To configure player links with Discord SRV please refer to Discord SRV [tutorial](https://docs.discordsrv.com/Installation/) explaining every step in the configuration process. After that, there is not much needed to be done on our plugin's side.
 
 # Configuring BetterDiscord plugin
