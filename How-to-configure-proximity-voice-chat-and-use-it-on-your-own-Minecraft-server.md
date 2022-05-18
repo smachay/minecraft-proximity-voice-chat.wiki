@@ -1,4 +1,3 @@
-# How to configure proximity voice chat and use it on your own Minecraft server?
 In order to properly use our plugin, you need to perform some initial configuration steps. This wiki will guide you through everything you need to do.
 
 # Configuring Minecraft plugin
