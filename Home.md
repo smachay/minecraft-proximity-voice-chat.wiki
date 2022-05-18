@@ -27,6 +27,7 @@ links:                         # Discord ID - Minecraft UID link list (that also
   00000000-0000-0000-0000-000000000000: 0
 ```
 ## Configuring WebSocket port
+As mentioned [here](https://github.com/smachay/minecraft-proximity-voice-chat/wiki#in-detail), Minecraft plugin provides volume data for all discord users through the WebSocket server. This means that a crucial step in configuring the DiscordVC plugin is preparing your environment for running the WebSocket server, more specifically **port forwarding**.
 ## Adding discord links
 There are two ways of configuring our plugin: using our own Discord link system or Discord SRV. Our implementation is a lot simpler and faster in configuration, however, Discord SRV solution is a lot more flexible and user-friendly. Also please keep in mind that if you choose our implementation you will need to manually add every player to the config file whereas in Discord SRV every player can link their accounts on their own.
 
