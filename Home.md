@@ -1,7 +1,7 @@
-# How to configure proximity voice chat and use it on your own Minecraft server
+# How to configure proximity voice chat and use it on your own Minecraft server?
 In order to properly use our plugin, you need to perform some initial configuration steps. This wiki will guide you through everything you need to do.
 
-# Configuring the plugin
+# Configuring Minecraft plugin
 As with any other Bukkit plugin, first, you need to download the *.jar* file and place it into your *plugins* folder. After running the server for the first time with the plugin loaded, config file should be generated. It will look something like this:
 ```yml
 maxHearDistance: 100                           # Max hearing distance in blocks
@@ -26,3 +26,5 @@ Please make sure that this data is formatted correctly (exactly as template data
 
 ### Player links configuration using Discord SRV
 To configure player links with Discord SRV please refer to Discord SRV [tutorial](https://docs.discordsrv.com/Installation/) explaining every step in the configuration process. After that, there is not much needed to be configured on this plugin's side.
+
+# Configuring BetterDiscord plugin
